@@ -1,0 +1,11 @@
+{
+  "best_params": {
+    "n_factors": 100,
+    "reg_all": 0.05,
+    "lr_all": 0.005,
+    "n_epochs": 20
+  },
+  "holdout_rmse": 0.9295509698535418,
+  "model_path": "/Users/milindkoduri/RecSys/artifacts/svd_model.pkl",
+  "movies_csv": "/Users/milindkoduri/RecSys/artifacts/movies.csv"
+}

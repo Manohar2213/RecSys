@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+  <section class="card">
+    <h2>About This Project</h2>
+    <p>Recommendation systems are intelligent algorithms designed to filter and present information tailored to user preferences, thereby influencing decision-making and enhancing user satisfaction (Ricci, Rokach, &amp; Shapira, 2015).</p>
+    <p>This app uses collaborative filtering with matrix factorization (SVD) implemented via the Surprise library on the MovieLens 100K dataset (Harper &amp; Konstan, 2015). A grid search is run for hyperparameters, and performance is evaluated with RMSE on an 80/20 split. The trained model is then served via this Flask web app.</p>
+    <ul>
+      <li><strong>Dataset</strong>: MovieLens 100K</li>
+      <li><strong>Algorithm</strong>: SVD (CF)</li>
+      <li><strong>Metric</strong>: RMSE</li>
+      <li><strong>Deployment</strong>: Flask</li>
+    </ul>
+  </section>
+{% endblock %}
+
+
